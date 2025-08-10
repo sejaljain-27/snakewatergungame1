@@ -1,0 +1,37 @@
+body {
+    background: #222;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+}
+.container {
+    background: #333;
+    padding: 2rem 3rem;
+    border-radius: 10px;
+    box-shadow: 0 0 20px #000a;
+    text-align: center;
+}
+.choices button {
+    font-size: 1.2rem;
+    margin: 0.5rem;
+    padding: 0.7rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    background: #444;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.choices button:hover {
+    background: #0f0;
+    color: #222;
+}
+#result {
+    margin-top: 1.5rem;
+    font-size: 1.3rem;
+    min-height: 2rem;
+}
